@@ -1,5 +1,5 @@
 ---
-name: amplifi-marketing-email
+name: amplifi-mkt-email
 description: Create Amplifi-branded HTML marketing emails (newsletters, thought-leadership sends, product announcements, event and webinar invites) that render reliably across email clients. Applies Amplifi's color palette, logo usage, and house writing style. Use whenever someone asks to write, build, design, or format an Amplifi marketing email, campaign send, or email newsletter, or when the Amplifi Campaign Creator passes in copy that needs to become a finished HTML email.
 ---
 

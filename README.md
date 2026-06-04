@@ -11,7 +11,7 @@ which supplies the topic, audience, and copy. It also works standalone.
 ## What's in the skill
 
 ```
-amplifi-marketing-email/
+amplifi-mkt-email/
 ├── SKILL.md                          # how Claude uses the skill (start here)
 ├── references/
 │   ├── brand-standards.md            # colors, logo, "magenta is the singular hero"
@@ -30,19 +30,19 @@ amplifi-marketing-email/
 ## Share it: build the zip
 
 Colleagues install the skill by uploading a zip into their Claude instance, so
-the deliverable is `amplifi-marketing-email.zip` containing the skill folder.
+the deliverable is `amplifi-mkt-email.zip` containing the skill folder.
 
 To rebuild it after a change:
 
 ```bash
-zip -r amplifi-marketing-email.zip amplifi-marketing-email -x '*.DS_Store'
+zip -r amplifi-mkt-email.zip amplifi-mkt-email -x '*.DS_Store'
 ```
 
 ## Install it (for colleagues)
 
-1. Get `amplifi-marketing-email.zip`.
+1. Get `amplifi-mkt-email.zip`.
 2. Upload it as a skill into your Amplifi Claude project (or unzip it into your
-   Claude Code skills directory, e.g. `~/.claude/skills/amplifi-marketing-email/`).
+   Claude Code skills directory, e.g. `~/.claude/skills/amplifi-mkt-email/`).
 3. Ask Claude to write an Amplifi marketing email, or call it from Campaign
    Creator. The skill triggers automatically when the request is about building
    an Amplifi marketing email.
