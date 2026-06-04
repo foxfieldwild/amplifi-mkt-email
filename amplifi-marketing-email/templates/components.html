@@ -1,0 +1,149 @@
+<!--
+  Amplifi email component library
+  Copy-paste blocks. Each is a self-contained table row (<tr>) meant to drop into
+  the 600px container in any of the templates. Keep inline styles. Fill {{PLACEHOLDERS}}.
+  Palette: magenta #F005A2 / hover #C7048A / wash #FDE5F1 | ink #10131E |
+           slate-600 #4A4D5C | slate-100 #E5E7EB | slate-50 #F5F6F8 | white #FFFFFF
+  Rule: magenta is the singular hero. One CTA per email; one or two emphasis moments max.
+-->
+
+<!-- ============================================================= -->
+<!-- PRIMARY BUTTON (bulletproof, Outlook-safe). One per email.    -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 40px 40px;">
+    <!--[if mso]>
+    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{CTA_URL}}" style="height:48px;v-text-anchor:middle;width:320px;" arcsize="0%" stroke="f" fillcolor="#F005A2">
+    <w:anchorlock/>
+    <center style="color:#FFFFFF;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;">{{CTA_LABEL}}</center>
+    </v:roundrect>
+    <![endif]-->
+    <!--[if !mso]><!-- -->
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td align="center" bgcolor="#F005A2" style="border-radius:2px;">
+          <a href="{{CTA_URL}}" target="_blank" style="display:inline-block; padding:14px 32px; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#FFFFFF; background-color:#F005A2; border-radius:2px;">
+            {{CTA_LABEL}} &nbsp;&rarr;
+          </a>
+        </td>
+      </tr>
+    </table>
+    <!--<![endif]-->
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- ARROW LINK (lighter-weight CTA, like the reference example)   -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 40px 40px;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td valign="middle" style="padding-right:14px;">
+          <a href="{{CTA_URL}}" target="_blank" style="display:inline-block; width:36px; height:36px; background-color:#F005A2; border-radius:50%; text-align:center; line-height:36px; color:#FFFFFF; font-family:Arial,sans-serif; font-size:18px; font-weight:700;">&rarr;</a>
+        </td>
+        <td valign="middle">
+          <a href="{{CTA_URL}}" target="_blank" style="font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#10131E;">{{CTA_LABEL}}</a>
+          <div style="font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:18px; color:#4A4D5C; margin-top:2px;">{{CTA_SUBLABEL}}</div>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- MAGENTA HIGHLIGHT LINE (inline emphasis, use sparingly)       -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:0 40px 20px 40px;">
+    <p style="margin:0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:26px; color:#F005A2; font-weight:600;">
+      {{HIGHLIGHT_LINE}}
+    </p>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- SOFT CALLOUT BOX (magenta wash background)                    -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 24px 40px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#FDE5F1; border-radius:4px;">
+      <tr>
+        <td style="padding:24px 28px; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:25px; color:#10131E;">
+          {{CALLOUT_TEXT}}
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- PULL QUOTE (magenta left rule)                                -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 24px 40px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td width="4" style="background-color:#F005A2; width:4px;"></td>
+        <td style="padding:4px 0 4px 20px;">
+          <p style="margin:0 0 8px 0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:18px; line-height:27px; color:#10131E; font-weight:600;">
+            {{QUOTE_TEXT}}
+          </p>
+          <p style="margin:0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:20px; color:#4A4D5C;">
+            {{QUOTE_ATTRIBUTION}}
+          </p>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- DIVIDER                                                       -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr><td style="border-top:1px solid #E5E7EB; font-size:0; line-height:0;">&nbsp;</td></tr>
+    </table>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- TWO-COLUMN FEATURE ROW (stacks on mobile via .stack)          -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 16px 40px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td class="stack" width="50%" valign="top" style="padding-right:12px;">
+          <p style="margin:0 0 4px 0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:22px; font-weight:700; color:#10131E;">{{COL_1_TITLE}}</p>
+          <p style="margin:0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:21px; color:#4A4D5C;">{{COL_1_BODY}}</p>
+        </td>
+        <td class="stack" width="50%" valign="top" style="padding-left:12px;">
+          <p style="margin:0 0 4px 0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:16px; line-height:22px; font-weight:700; color:#10131E;">{{COL_2_TITLE}}</p>
+          <p style="margin:0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:14px; line-height:21px; color:#4A4D5C;">{{COL_2_BODY}}</p>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- IMAGE (always set width/height + alt; legible with images off)-->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 24px 40px;">
+    <img src="{{IMAGE_URL}}" width="520" height="auto" alt="{{IMAGE_ALT}}" style="display:block; width:100%; max-width:520px; height:auto; border-radius:4px;">
+  </td>
+</tr>
+
+<!-- ============================================================= -->
+<!-- LOGO STRIP (partner / client logos, e.g. "Working with...")   -->
+<!-- ============================================================= -->
+<tr>
+  <td class="px" style="padding:8px 40px 24px 40px;">
+    <p style="margin:0 0 12px 0; font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:13px; line-height:18px; color:#4A4D5C;">{{LOGO_STRIP_LABEL}}</p>
+    <img src="{{PARTNER_LOGOS_URL}}" width="520" height="auto" alt="{{PARTNER_LOGOS_ALT}}" style="display:block; width:100%; max-width:520px; height:auto;">
+  </td>
+</tr>
