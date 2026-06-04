@@ -49,15 +49,17 @@ zip -r amplifi-marketing-email.zip amplifi-marketing-email -x '*.DS_Store'
 
 ## Before the first real send: set the logo URLs
 
-Email clients do not reliably render SVG, so the templates reference hosted
-raster logos via two placeholders:
+Email clients do not reliably render SVG, so the ideal logos are hosted PNGs.
 
-- `{{LOGO_URL_DARK}}` - dark wordmark for light backgrounds (header).
-- `{{LOGO_URL_LIGHT}}` - white wordmark for dark backgrounds (footer).
+- **Footer (white wordmark, dark background):** wired to Amplifi's hosted SVG,
+  `https://goamplifi.com/dist/images/svgs/amplifi-logo.svg`. This renders in
+  Apple Mail but is **blank in Gmail and Outlook**. Export a transparent PNG
+  from that SVG and replace the URL before any broad send.
+- **Header (dark wordmark, light background):** still uses the
+  `{{LOGO_URL_DARK}}` placeholder. Host a dark transparent PNG and set it.
 
 Host transparent PNGs (2x resolution for retina) on a stable HTTPS URL and
-either tell Claude the URLs per email or hard-code them into the templates so
-every send uses them automatically.
+hard-code them into the templates so every send uses them automatically.
 
 ## Keeping it current
 

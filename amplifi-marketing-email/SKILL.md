@@ -84,15 +84,21 @@ URLs), list them clearly so the user knows what to swap in.
 ## Logos in email
 
 Email clients (Gmail, Outlook in particular) do not reliably render SVG, so the
-templates reference **hosted raster images** (PNG with transparent background, or
-JPG), never inline SVG. You supply two URLs:
+ideal is **hosted raster images** (PNG with transparent background, or JPG),
+never inline SVG. Two logo slots:
 
-- `{{LOGO_URL_DARK}}` - the dark/full-color wordmark, for light backgrounds (header).
-- `{{LOGO_URL_LIGHT}}` - the white wordmark, for dark backgrounds (footer).
+- Header (light background): the **dark** wordmark. Placeholder `{{LOGO_URL_DARK}}` - still needs a hosted URL.
+- Footer (dark background): the **white** wordmark. Currently wired to Amplifi's hosted SVG: `https://goamplifi.com/dist/images/svgs/amplifi-logo.svg`.
 
-Recommended export: 2x resolution for retina (e.g. display at 140px wide, export
-at 280px), transparent PNG, hosted on a stable HTTPS URL (your site or a CDN).
-Always set the displayed `width`/`height` and meaningful `alt="Amplifi"`.
+Important caveat on the current footer logo: it is an **SVG**, which renders in
+Apple Mail but shows blank in Gmail and Outlook. For any broad send, export a
+transparent **PNG** from that SVG and replace the URL. The `alt="Amplifi"` text
+keeps the brand legible even where the image fails.
+
+Recommended PNG export: 2x resolution for retina (e.g. display at 110px wide,
+export at 220px), transparent background, hosted on a stable HTTPS URL (the
+Amplifi site or a CDN). Always set the displayed `width`/`height` and meaningful
+`alt="Amplifi"`.
 
 ## If you are also writing the copy
 
